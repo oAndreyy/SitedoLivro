@@ -1,0 +1,49 @@
+
+body {
+	min-height: 100vh;
+	margin: 0;
+	padding: 20px;
+	text-align: center;
+	color: #e6eef8;
+	background: linear-gradient(180deg, #000000 0%, #04142b 100%);
+	background-attachment: fixed;
+	-webkit-font-smoothing: antialiased;
+	-moz-osx-font-smoothing: grayscale;
+    font-family:"MedievalSharp", cursive;
+    align-items: center;
+}
+h1 {
+    font-size: 3em;
+    margin-bottom: 20px;
+    font-family: "MedievalSharp", cursive;
+}
+.medievalsharp-regular {
+  font-family: "MedievalSharp", cursive;
+  font-weight: 400;
+  font-style: normal;
+}
+
+
+p2 {
+  max-width: 65ch; /* 'ch' baseia a largura no número de caracteres, ideal para leitura */
+  margin: 20px auto;  /* Centraliza o parágrafo na tela e adiciona espaço acima */
+  text-align: justify; /* Deixa as bordas retinhas como em um livro */
+  line-height: 1.6;    /* Dá um respiro entre as linhas */
+  
+  padding-left: 10%;
+  padding-right: 20;
+
+
+}
+.capa-container {
+  text-align: center; /* Centraliza a imagem */
+  margin-bottom: 30px; /* Dá espaço entre a capa e o texto */
+}
+
+.capa-livro {
+  max-width: 300px;  /* Define uma largura fixa para a capa */
+  width: 100%;       /* Garante que ela seja responsiva no celular */
+  height: auto;      /* Mantém a proporção sem achatar */
+  border: 5px solid #300f05; /* Um contorno marrom para parecer moldura */
+  box-shadow: 5px 5px 15px rgba(0,0,0,0.3); /* Uma sombra para dar profundidade */
+}
